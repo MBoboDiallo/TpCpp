@@ -1,0 +1,8 @@
+# Executables
+pokemon
+test
+*.o
+
+# Fichiers temporaires
+*~
+*.tmp
